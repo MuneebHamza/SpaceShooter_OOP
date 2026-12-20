@@ -1,0 +1,158 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\CC\\source\\repos\\SpaceShooter\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{004C82C7-C704-3005-3036-50605C8FA555}|SpaceShooter\\SpaceShooter.csproj|c:\\users\\cc\\source\\repos\\spaceshooter\\spaceshooter\\gameform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{004C82C7-C704-3005-3036-50605C8FA555}|SpaceShooter\\SpaceShooter.csproj|solutionrelative:spaceshooter\\gameform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{004C82C7-C704-3005-3036-50605C8FA555}|SpaceShooter\\SpaceShooter.csproj|c:\\users\\cc\\source\\repos\\spaceshooter\\spaceshooter\\gameform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{004C82C7-C704-3005-3036-50605C8FA555}|SpaceShooter\\SpaceShooter.csproj|solutionrelative:spaceshooter\\gameform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CC6F63C-FF1E-42CA-884C-EA98A5ACC196}|SpaceShooter\\SpaceShooter.csproj|C:\\Users\\CC\\source\\repos\\SpaceShooter\\spaceshooter\\gameform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6CC6F63C-FF1E-42CA-884C-EA98A5ACC196}|SpaceShooter\\SpaceShooter.csproj|solutionrelative:spaceshooter\\gameform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{004C82C7-C704-3005-3036-50605C8FA555}|SpaceShooter\\SpaceShooter.csproj|c:\\users\\cc\\source\\repos\\spaceshooter\\spaceshooter\\gameendform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{004C82C7-C704-3005-3036-50605C8FA555}|SpaceShooter\\SpaceShooter.csproj|solutionrelative:spaceshooter\\gameendform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{004C82C7-C704-3005-3036-50605C8FA555}|SpaceShooter\\SpaceShooter.csproj|c:\\users\\cc\\source\\repos\\spaceshooter\\spaceshooter\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{004C82C7-C704-3005-3036-50605C8FA555}|SpaceShooter\\SpaceShooter.csproj|solutionrelative:spaceshooter\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6CC6F63C-FF1E-42CA-884C-EA98A5ACC196}|SpaceShooter\\SpaceShooter.csproj|C:\\Users\\CC\\source\\repos\\SpaceShooter\\spaceshooter\\menuform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6CC6F63C-FF1E-42CA-884C-EA98A5ACC196}|SpaceShooter\\SpaceShooter.csproj|solutionrelative:spaceshooter\\menuform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{004C82C7-C704-3005-3036-50605C8FA555}|SpaceShooter\\SpaceShooter.csproj|c:\\users\\cc\\source\\repos\\spaceshooter\\spaceshooter\\menuform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{004C82C7-C704-3005-3036-50605C8FA555}|SpaceShooter\\SpaceShooter.csproj|solutionrelative:spaceshooter\\menuform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{004C82C7-C704-3005-3036-50605C8FA555}|SpaceShooter\\SpaceShooter.csproj|c:\\users\\cc\\source\\repos\\spaceshooter\\spaceshooter\\scoremanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{004C82C7-C704-3005-3036-50605C8FA555}|SpaceShooter\\SpaceShooter.csproj|solutionrelative:spaceshooter\\scoremanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GameForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\CC\\source\\repos\\SpaceShooter\\SpaceShooter\\GameForm.cs",
+              "RelativeDocumentMoniker": "SpaceShooter\\GameForm.cs",
+              "ToolTip": "C:\\Users\\CC\\source\\repos\\SpaceShooter\\SpaceShooter\\GameForm.cs [Design]",
+              "RelativeToolTip": "SpaceShooter\\GameForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T09:14:40.741Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{25f7e850-ffa1-11d0-b63f-00a0c922e851}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GameEndform.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\CC\\source\\repos\\SpaceShooter\\SpaceShooter\\GameEndform.cs",
+              "RelativeDocumentMoniker": "SpaceShooter\\GameEndform.cs",
+              "ToolTip": "C:\\Users\\CC\\source\\repos\\SpaceShooter\\SpaceShooter\\GameEndform.cs [Design]",
+              "RelativeToolTip": "SpaceShooter\\GameEndform.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T14:21:12.376Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MenuForm.cs",
+              "DocumentMoniker": "C:\\Users\\CC\\source\\repos\\SpaceShooter\\SpaceShooter\\MenuForm.cs",
+              "RelativeDocumentMoniker": "SpaceShooter\\MenuForm.cs",
+              "ToolTip": "C:\\Users\\CC\\source\\repos\\SpaceShooter\\SpaceShooter\\MenuForm.cs",
+              "RelativeToolTip": "SpaceShooter\\MenuForm.cs",
+              "ViewState": "AgIAAGsAAAAAAAAAAAAAAGcAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T12:18:55.771Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GameForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\CC\\source\\repos\\SpaceShooter\\SpaceShooter\\GameForm.cs",
+              "RelativeDocumentMoniker": "SpaceShooter\\GameForm.cs",
+              "ToolTip": "C:\\Users\\CC\\source\\repos\\SpaceShooter\\SpaceShooter\\GameForm.cs [Design]",
+              "RelativeToolTip": "SpaceShooter\\GameForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T14:22:25.92Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GameForm.cs",
+              "DocumentMoniker": "C:\\Users\\CC\\source\\repos\\SpaceShooter\\SpaceShooter\\GameForm.cs",
+              "RelativeDocumentMoniker": "SpaceShooter\\GameForm.cs",
+              "ToolTip": "C:\\Users\\CC\\source\\repos\\SpaceShooter\\SpaceShooter\\GameForm.cs",
+              "RelativeToolTip": "SpaceShooter\\GameForm.cs",
+              "ViewState": "AgIAAFMBAAAAAAAAAAA7wGsBAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T09:30:40.873Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MenuForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\CC\\source\\repos\\SpaceShooter\\SpaceShooter\\MenuForm.cs",
+              "RelativeDocumentMoniker": "SpaceShooter\\MenuForm.cs",
+              "ToolTip": "C:\\Users\\CC\\source\\repos\\SpaceShooter\\SpaceShooter\\MenuForm.cs [Design]",
+              "RelativeToolTip": "SpaceShooter\\MenuForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T11:35:36.611Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ScoreManager.cs",
+              "DocumentMoniker": "C:\\Users\\CC\\source\\repos\\SpaceShooter\\SpaceShooter\\ScoreManager.cs",
+              "RelativeDocumentMoniker": "SpaceShooter\\ScoreManager.cs",
+              "ToolTip": "C:\\Users\\CC\\source\\repos\\SpaceShooter\\SpaceShooter\\ScoreManager.cs",
+              "RelativeToolTip": "SpaceShooter\\ScoreManager.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAA6wD0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T11:12:48.234Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\CC\\source\\repos\\SpaceShooter\\SpaceShooter\\Program.cs",
+              "RelativeDocumentMoniker": "SpaceShooter\\Program.cs",
+              "ToolTip": "C:\\Users\\CC\\source\\repos\\SpaceShooter\\SpaceShooter\\Program.cs",
+              "RelativeToolTip": "SpaceShooter\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-20T12:37:48.899Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

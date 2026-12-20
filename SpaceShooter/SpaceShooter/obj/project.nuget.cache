@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "77GEoSExBJM=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\CC\\source\\repos\\SpaceShooter\\SpaceShooter\\SpaceShooter.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\CC\\.nuget\\packages\\ezinput\\1.3.2\\ezinput.1.3.2.nupkg.sha512"
+  ],
+  "logs": []
+}
